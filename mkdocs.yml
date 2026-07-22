@@ -1,0 +1,17 @@
+site_name: cardiopy
+site_description: A curated collection of cardiovascular, clinical trial, and heart disease datasets for data analysis, statistical modeling, and machine learning research in Python.
+site_author: Yuna Youn Ipanaque
+repo_url: https://github.com/yuyoun25/cardiopy
+repo_name: yuyoun25/cardiopy
+theme:
+  name: material
+  language: en
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    scheme: default
+    primary: red
+    accent: indigo
+nav:
+  - Home: index.md
+  - Examples: examples.md

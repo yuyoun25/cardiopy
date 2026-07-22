@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Youn Ipanaque
+    given-names: Yuna
+    email: yuna.youn@alum.udep.edu.pe
+    orcid: "https://orcid.org/0009-0003-8091-7504"
+title: "cardiopy"
+version: 0.1.0
+date-released: 2026-07-23
+abstract: "A curated collection of cardiovascular and cardiac disease datasets for data analysis, statistical modeling, and machine learning research. Includes UCI/Cleveland heart disease diagnostics, coronary and Framingham risk studies, heart attack and cardiac arrest prediction data, ECG time-series signals, hospital-level cardiac care performance metrics, and regional patient datasets from India, Bangladesh, Iraq, and the United States."
+keywords:
+  - cardiology
+  - cardiovascular disease
+  - heart disease
+  - datasets
+  - heart attack
+  - cardiac arrest
+  - coronary heart disease
+  - Framingham study
+  - ECG
+  - electrocardiogram
+  - risk prediction
+  - clinical data
+  - biomedical data
+  - epidemiology
+  - biostatistics
+  - predictive modeling
+  - classification
+  - time series
+  - prognostic factors
+  - patient records
+  - data science
+  - statistics
+  - research
+  - open science
+  - open data
+  - medical statistics
+license: MIT
+repository-code: "https://github.com/yuyoun25/cardiopy"
+type: software
